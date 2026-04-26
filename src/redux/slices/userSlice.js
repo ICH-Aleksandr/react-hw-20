@@ -1,0 +1,15 @@
+import { createSlice } from "@reduxjs/toolkit";
+
+const userSlice = createSlice({
+  name: "users",
+  initialState: {
+    list: [
+      { id: 1, name: "Alice", email: "alice@example.com" },
+      { id: 2, name: "Bob", email: "bob@example.com" },
+      { id: 3, name: "Charlie", email: "charlie@example.com" },
+    ],
+  },
+  reducers: {},
+});
+
+export default userSlice.reducer;
